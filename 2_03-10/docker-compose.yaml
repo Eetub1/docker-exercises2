@@ -1,8 +1,6 @@
 services:
   frontend:
     image: eetub/example-frontend
-    ports:
-      - 5001:5001
 
   backend:
     image: eetub/example-backend
@@ -28,8 +26,6 @@ services:
 
   nginx:
     image: nginx
-    ports:
-      - 8000:80
     volumes:
       - ./nginx.conf:/etc/nginx/nginx.conf
     depends_on:
